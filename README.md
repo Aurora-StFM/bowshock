@@ -67,7 +67,7 @@ Bowshock has the same hardware support as the kit version it's built from.
 
 ## Why
 
-The kit installs Fedora next to Windows and then layers the Surface's
+The kit installs Fedora and then layers the Surface's
 packages on top. That works, but every kernel or support update is
 installed on the Surface itself, and a bad combination can leave it
 unable to boot until you fix it by hand.
@@ -84,10 +84,11 @@ where the kernel, firmware and device tree all have to match.
 <!-- TODO: decide between an installer ISO and rebasing an existing Fedora
      Atomic install; the kit's dual-boot installer may carry over. -->
 
-Bowshock is installed next to Windows, like the kit. See the kit's
+Like the kit, Bowshock can be installed next to Windows (dual boot) or on
+its own, using the whole drive. See the kit's
 [Installation guide](https://github.com/Aurora-StFM/surface-pro-x-fedora/wiki/Installation)
-for preparing Windows (BitLocker recovery key, Secure Boot) until Bowshock
-has its own.
+for preparing the Surface (BitLocker recovery key, Secure Boot) until
+Bowshock has its own.
 
 To switch an existing Fedora Atomic install on a Surface Pro X to Bowshock:
 
