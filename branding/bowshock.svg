@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 135.46667 135.46667">
+  <defs>
+    <radialGradient id="shock" cx="267.72809" cy="61.429684" r="199.56093" gradientUnits="userSpaceOnUse"
+        gradientTransform="matrix(1.8333672,0,0,0.73287447,-305.52764,50.769188)">
+      <stop offset="0.6496799" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.72267866" stop-color="#b6fcff"/>
+    </radialGradient>
+    <radialGradient id="star" cx="60.495056" cy="61.293541" r="18.670515" gradientUnits="userSpaceOnUse"
+        gradientTransform="matrix(1.2899799,0,0,1.2899799,-26.95304,-7.3889378)">
+      <stop offset="0" stop-color="#f4fefe"/>
+      <stop offset="1" stop-color="#add5d6"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#shock)" transform="rotate(-45)"
+      d="M 125.14133,9.0491027 A 199.56093,86.743965 0 0 1 322.85828,96.584542 199.56093,86.743965 0 0 1 121.48276,182.52974 199.56093,86.743965 0 0 1 -76.246927,94.99974 199.56093,86.743965 0 0 1 125.11609,9.0490024 l -1.81036,86.7403956 z"/>
+  <circle cx="57.951256" cy="77.515411" r="24.084589" fill="url(#star)"/>
+</svg>
